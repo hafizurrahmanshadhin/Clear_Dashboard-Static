@@ -1,0 +1,301 @@
+@media screen and (min-width: 1500px) {
+  .ms--form--area .container {
+    max-width: 1365px;
+  }
+}
+
+/* header area style starts */
+.ms--form--header--area {
+  display: flex;
+  justify-content: end;
+  padding: 30px 0px;
+}
+.ms--form--header--button--area {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.ms--form--header--button--area .home--icon {
+  width: 35px;
+  height: 35px;
+}
+
+.ms--form--header--button--area .home--icon a {
+  width: 100%;
+  height: 100%;
+}
+
+.ms--form--header--button--area .home--icon a img {
+  width: 100%;
+  height: 100%;
+}
+
+.ms--form--header--button--area .header--btn--wrapper a {
+  padding: 8px 24px;
+  border-radius: 5px;
+  border: 1px solid #0d6efd;
+  background: #0d6efd;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ms--form--header--button--area .header--btn--wrapper a p {
+  color: #f5fcff;
+  font-size: 25px;
+  line-height: 40px;
+  text-transform: capitalize;
+}
+
+.ms--form--header--button--area .header--btn--wrapper a img {
+  width: 21px;
+  height: 21px;
+}
+/* header area style ends */
+
+/* from progress area style starts */
+.ms--form--progress--area {
+  display: flex;
+  align-items: center;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.ms--form--progress--area .single--progress {
+  width: 50px;
+  height: 40px;
+  border: 1px solid #d9d9d9;
+  background: #f5fcff;
+}
+
+.ms--form--progress--area .single--progress.active {
+  background-color: #1eb041;
+}
+
+.ms--form--progress--area .single--progress:first-child {
+  border-radius: 10px 0px 0px 10px;
+}
+.ms--form--progress--area .single--progress:last-child {
+  border-radius: 0px 10px 10px 0px;
+}
+
+.ms--back--button--wrapper {
+  margin-bottom: 75px;
+}
+
+.ms--back--button--wrapper a {
+  padding: 10px 36px;
+  border-radius: 5px;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: fit-content;
+}
+
+.ms--back--button--wrapper a p {
+  color: #f5fcff;
+  font-size: 25px;
+  line-height: normal;
+}
+
+.ms--back--button--wrapper a img {
+  width: 21px;
+  height: 21px;
+  transform: rotate(-180deg);
+}
+/* from progress area style ends */
+
+/* form content style starts */
+.ms--multi--step--form--content {
+  padding: 35px 0px 85px;
+}
+
+.ms--single--multi--step .ms--form--title {
+  color: #000;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 64px;
+  text-align: center;
+}
+
+.ms--form--confirm--btn--wrapper {
+  padding: 30px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.ms--single--confirm--btn {
+  padding: 16px 4px;
+  width: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  border: 1px solid #000;
+  background-color: #bce7fe;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.ms--single--confirm--btn p {
+  color: #000;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 48px;
+  transition: 0.3s ease-in-out;
+}
+
+.ms--single--confirm--btn:hover {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.ms--single--confirm--btn:hover p {
+  color: #fff;
+}
+.ms--single--confirm--btn.special--instruction--button {
+  position: relative;
+}
+
+.ms--single--confirm--btn .special--instruction--text {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #f4dc6d;
+  transition: 0.3s ease-in-out;
+  position: absolute;
+  top: -8px;
+  right: -290px;
+  width: 255px;
+  opacity: 0;
+}
+
+.ms--single--confirm--btn:hover .special--instruction--text {
+  opacity: 1;
+}
+
+.ms--single--confirm--btn .special--instruction--text p {
+  color: #ff0303;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 160%; /* 32px */
+}
+
+.ms--single--step--select .select--holder {
+  width: fit-content;
+  position: relative;
+}
+
+.ms--single--step--select .primary--select {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #000;
+  background-color: #bce7fe;
+  cursor: pointer;
+}
+
+.ms--single--step--select .primary--select p {
+  color: #000;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 48px;
+  transition: 0.3s ease-in-out;
+}
+
+.ms--single--step--select .primary--select img {
+  width: 25px;
+  height: 25px;
+}
+
+.ms--single--step--select .select--item--holder {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  background: #c4e2ef;
+  box-shadow: 0px 4px 14px 0px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: absolute;
+  width: 100%;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.ms--single--step--select .select--item--holder.show--holder {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ms--single--step--select .select--item--holder .select--item {
+  padding: 12px 16px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.3s ease-in-out;
+  height: 44px;
+  width: 100%;
+  display: block;
+  border: none;
+}
+
+.ms--single--step--select .select--item--holder .select--item:hover {
+  font-size: 17px;
+  font-weight: 500;
+  background: #c4e2ef;
+}
+
+.select--wrapper .ms--single--confirm--btn {
+  width: 330px;
+}
+.ms--single--confirm--btn.warning--text--wrapper {
+  position: relative;
+}
+
+.ms--single--confirm--btn.warning--text--wrapper .warning--text {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 450px;
+  background-color: #f5fcff;
+  position: absolute;
+  top: -10px;
+  right: -550px;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease-in-out;
+}
+
+.ms--single--confirm--btn.warning--text--wrapper:hover .warning--text {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ms--single--confirm--btn.warning--text--wrapper .warning--text img {
+  width: 87px;
+  height: 78px;
+}
+
+.ms--single--confirm--btn.warning--text--wrapper .warning--text p {
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 32px;
+}
+/* form content style ends */
+
+/* personalization form area style starts */
+.ms--personal--form--area {
+  background: #f5fcff;
+  box-shadow: 0px 4px 8px 0px rgba(21, 21, 21, 0.08);
+}
+
+.ms--personal--form--header {
+  justify-content: space-between;
+}
+/* personalization form area style ends */
